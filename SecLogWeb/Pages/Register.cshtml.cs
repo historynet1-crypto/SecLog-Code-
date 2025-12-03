@@ -16,8 +16,8 @@ namespace SecLogWeb.Pages
         private static readonly System.Collections.Generic.Dictionary<string, string> ValidRegistrationPairs =
             new()
             {
-                { "1234", "bedrijf@example.com" },
-                { "9876", "contact@voorbeeld.nl" }
+                {"4277",  "gay12@hotmail.com"},
+                { "2354", "poep@gmail.com" }
             };
 
         public void OnGet()

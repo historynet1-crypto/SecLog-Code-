@@ -3,19 +3,13 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Text.RegularExpressions;
 using System.Security.Cryptography;
 using System.Text;
-using SecLogWeb.Data;
 using SecLogWeb.Models;
 
 namespace SecLogWeb.Pages
 {
     public class CreatePasswordModel : PageModel
     {
-        private readonly AppDbContext _db;
-
-        public CreatePasswordModel(AppDbContext db)
-        {
-            _db = db;
-        }
+       
 
         [BindProperty(SupportsGet = true)]
         public string Email { get; set; } = string.Empty;
@@ -68,7 +62,8 @@ namespace SecLogWeb.Pages
             }
 
             // Check if user already exists
-            var existing = _db.Users.FirstOrDefault(u => u.Email.ToLower() == email.ToLower());
+            Db db = new Db();
+            var existing = db.GetAllUsers().FirstOrDefault(u => u.Email.ToLower() == email.ToLower());
             if (existing != null)
             {
                 ModelState.AddModelError(string.Empty, "Er bestaat al een account met dit e-mailadres.");
@@ -89,8 +84,9 @@ namespace SecLogWeb.Pages
                 CreatedAt = DateTime.UtcNow
             };
 
-            _db.Users.Add(user);
-            _db.SaveChanges();
+            //db.Users.Add(user);
+            //db.SaveChanges();
+            db.AddUser(user);
 
             // After creating the account, redirect to login
             return RedirectToPage("/Login");

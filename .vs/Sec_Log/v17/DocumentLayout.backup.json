@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\pages\\createpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\pages\\createpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|c:\\users\\thata\\onedrive\\desktop\\sec_log\\seclogweb\\seclogweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2A446077-F12F-AEF0-EC9A-43CA2CE4849E}|SecLogWeb\\SecLogWeb.csproj|solutionrelative:seclogweb\\seclogweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "SecLogWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\appsettings.json",
+              "RelativeToolTip": "SecLogWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T13:50:44.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Pages\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "SecLogWeb\\Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:32:11.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreatePassword.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\CreatePassword.cshtml.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Pages\\CreatePassword.cshtml.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\CreatePassword.cshtml.cs",
+              "RelativeToolTip": "SecLogWeb\\Pages\\CreatePassword.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:33:15.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Db.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Db.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Db.cs",
+              "RelativeToolTip": "SecLogWeb\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:39:43.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Models\\User.cs",
+              "RelativeToolTip": "SecLogWeb\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:17:22.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "SecLogWeb\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Login.cshtml",
+              "RelativeToolTip": "SecLogWeb\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T14:34:23.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "SecLogWeb\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:32:57.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Program.cs",
+              "RelativeDocumentMoniker": "SecLogWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\Program.cs",
+              "RelativeToolTip": "SecLogWeb\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:33:25.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SecLogWeb",
+              "DocumentMoniker": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\SecLogWeb.csproj",
+              "RelativeDocumentMoniker": "SecLogWeb\\SecLogWeb.csproj",
+              "ToolTip": "C:\\Users\\Thata\\OneDrive\\Desktop\\Sec_Log\\SecLogWeb\\SecLogWeb.csproj",
+              "RelativeToolTip": "SecLogWeb\\SecLogWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T13:39:29.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

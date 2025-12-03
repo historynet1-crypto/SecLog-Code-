@@ -1,18 +1,14 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using System.Security.Cryptography;
-using System.Text;
-using SecLogWeb.Data;
+
 
 namespace SecLogWeb.Pages
 {
     public class LoginModel : PageModel
     {
-        private readonly AppDbContext _db;
 
-        public LoginModel(AppDbContext db)
+        public LoginModel()
         {
-            _db = db;
         }
 
         [BindProperty]
@@ -23,6 +19,7 @@ namespace SecLogWeb.Pages
 
         public void OnGet()
         {
+
         }
 
         public IActionResult OnPost()
@@ -33,32 +30,45 @@ namespace SecLogWeb.Pages
                 return Page();
             }
 
+            Db db = new Db();
+            var users = db.GetAllUsers();
+
+            //var saltBytes = Convert.FromBase64String(user.PasswordSalt);
+            //var expectedHash = Convert.FromBase64String(user.PasswordHash);
+            //var computed = Rfc2898DeriveBytes.Pbkdf2(Encoding.UTF8.GetBytes(Password), saltBytes, 100_000, HashAlgorithmName.SHA256, expectedHash.Length);
+            //if (CryptographicOperations.FixedTimeEquals(computed, expectedHash))
+            //{
+            //    return RedirectToPage("/Dashboard");
+            //}
+
             // Try database first
             var email = Email.Trim();
-            var user = _db.Users.FirstOrDefault(u => u.Email.ToLower() == email.ToLower());
+            var user = users.FirstOrDefault(u => u.Email.ToLower() == email.ToLower());
             if (user != null)
             {
                 try
                 {
-                    var saltBytes = Convert.FromBase64String(user.PasswordSalt);
-                    var expectedHash = Convert.FromBase64String(user.PasswordHash);
-                    var computed = Rfc2898DeriveBytes.Pbkdf2(Encoding.UTF8.GetBytes(Password), saltBytes, 100_000, HashAlgorithmName.SHA256, expectedHash.Length);
-                    if (CryptographicOperations.FixedTimeEquals(computed, expectedHash))
+                    // TODO - Hash and check
+                    if(user.PasswordHash == Password)
                     {
                         return RedirectToPage("/Dashboard");
                     }
+
+                    ModelState.AddModelError(string.Empty, "Verkeerd e-mail of wachtwoord.");
+                    return Page();
                 }
                 catch
                 {
-                    // fall through to generic error
+                    ModelState.AddModelError(string.Empty, "Verkeerd e-mail of wachtwoord.");
+                    return Page();
                 }
             }
 
-            // Fallback to the legacy hardcoded admin account for convenience
-            if (Email == "admin@admin.com" && Password == "1234")
-            {
-                return RedirectToPage("/Dashboard");
-            }
+            //// Fallback to the legacy hardcoded admin account for convenience
+            //if (Email == "admin@admin.com" && Password == "1234")
+            //{
+            //    return RedirectToPage("/Dashboard");
+            //}
 
             ModelState.AddModelError(string.Empty, "Onjuiste inloggegevens.");
             return Page();
